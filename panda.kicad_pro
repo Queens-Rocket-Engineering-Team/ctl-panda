@@ -768,7 +768,7 @@
         "uuid": "226c5870-4123-4efa-a2b3-b42d02f59bb7"
       }
     ],
-    "used_designators": "U1-14,D1-49,Q1-5,R1-81,TP1-4,TP6-9,BZ1,L1-2,FB1,Y1-2,#PWR1-143,#PWR160-161,CR1,H1-4,C1-65,J1-5,J13,J21,K1,F1-17",
+    "used_designators": "#PWR64-65,#PWR72-73,#PWR80,#PWR151-207,D50-61,R22,R75,R82-102,C22,C69-94",
     "variants": []
   },
   "sheets": [
@@ -819,6 +819,34 @@
     [
       "858bb7d5-a0c0-43c7-b3b2-5d4cfc3c77ec",
       "ADS131M08_AIN7"
+    ],
+    [
+      "c98ea09c-2573-46b6-aac8-2f63214ea4bd",
+      "Thermocouple ADC"
+    ],
+    [
+      "3085221d-3e6c-4f8c-9f0c-dd34119d0a2e",
+      "TC Frontend"
+    ],
+    [
+      "bb2f0702-cbbe-4ac1-b297-36d4f5cb38e0",
+      "TC Frontend1"
+    ],
+    [
+      "1a2b44b7-951b-411f-b62d-183d9c82695a",
+      "TC Frontend2"
+    ],
+    [
+      "2bcb160a-b138-4bee-b2e4-e4ce93d420f9",
+      "TC Frontend3"
+    ],
+    [
+      "ef2ae698-6b4d-4b40-a0b9-5de9c8dfca45",
+      "TC Frontend4"
+    ],
+    [
+      "a9e9d2ac-4d3b-46ea-a1b1-4103c30be662",
+      "TC Frontend5"
     ]
   ],
   "text_variables": {},

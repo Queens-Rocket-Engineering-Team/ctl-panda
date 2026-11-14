@@ -4631,7 +4631,7 @@
 		)
 		(uuid "8295c238-ccb9-4e0b-b98e-5a6f33a3b3eb")
 	)
-	(text "Use buck to drop just above 5V so that\nripple can be smoothed by 5V LDO"
+	(text "Use buck to drop just above 5V so that\nripple can be filtered by 5V LDO"
 		(exclude_from_sim no)
 		(at 230.632 28.956 0)
 		(effects

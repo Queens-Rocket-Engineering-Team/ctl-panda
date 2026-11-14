@@ -1070,6 +1070,52 @@
 		)
 	)
 	(sheet
+		(at 31.75 73.66)
+		(size 36.83 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c98ea09c-2573-46b6-aac8-2f63214ea4bd")
+		(property "Sheetname" "Thermocouple ADC"
+			(at 31.75 72.9484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "tc_adc.kicad_sch"
+			(at 31.75 93.2946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "panda"
+				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 195.58 36.83)
 		(size 29.21 31.75)
 		(exclude_from_sim no)

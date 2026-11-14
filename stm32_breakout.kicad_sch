@@ -10041,7 +10041,7 @@
 			(justify left bottom)
 		)
 		(uuid "19a437d6-7a8b-4886-83fb-d3d392f216f0")
-		(property "Netclass" "DIFF_100"
+		(property "Net Class" "DIFF_100"
 			(at 282.956 159.004 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10093,7 +10093,7 @@
 			(justify left bottom)
 		)
 		(uuid "3e700a24-c768-41b3-810e-105707054332")
-		(property "Netclass" "DIFF_90"
+		(property "Net Class" "DIFF_90"
 			(at 364.49 44.704 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10125,7 +10125,7 @@
 			(justify right bottom)
 		)
 		(uuid "5751bba8-d1cc-43d8-8852-8d80970a1a2b")
-		(property "Netclass" "DIFF_100"
+		(property "Net Class" "DIFF_100"
 			(at 335.026 175.514 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10157,7 +10157,7 @@
 			(justify left bottom)
 		)
 		(uuid "7439df69-0fac-4e02-9be7-eaccce93e4ef")
-		(property "Netclass" "DIFF_100"
+		(property "Net Class" "DIFF_100"
 			(at 282.956 156.464 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10189,7 +10189,7 @@
 			(justify left bottom)
 		)
 		(uuid "7cb507cd-fadc-404f-a997-0bb1c3ebff61")
-		(property "Netclass" "DIFF_90"
+		(property "Net Class" "DIFF_90"
 			(at 364.49 42.164 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10231,7 +10231,7 @@
 			(justify right bottom)
 		)
 		(uuid "9d7d569b-8864-4b79-9689-4d01746f7267")
-		(property "Netclass" "DIFF_100"
+		(property "Net Class" "DIFF_100"
 			(at 335.026 162.814 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10283,7 +10283,7 @@
 			(justify left bottom)
 		)
 		(uuid "ce507bdd-b89e-4df9-857b-d10ca19cd5a1")
-		(property "Netclass" "DIFF_90"
+		(property "Net Class" "DIFF_90"
 			(at 326.39 44.704 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10315,7 +10315,7 @@
 			(justify left bottom)
 		)
 		(uuid "e4b082f0-11ea-45ea-9769-46c55f1936a6")
-		(property "Netclass" "DIFF_90"
+		(property "Net Class" "DIFF_90"
 			(at 326.644 42.164 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10337,7 +10337,7 @@
 			(justify left bottom)
 		)
 		(uuid "eba9294b-f0e4-4df0-9852-be80f000b054")
-		(property "Netclass" "DIFF_100"
+		(property "Net Class" "DIFF_100"
 			(at 282.956 161.544 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10359,7 +10359,7 @@
 			(justify right bottom)
 		)
 		(uuid "ec2e3aac-5ff6-43fe-92a9-37e5173b228b")
-		(property "Netclass" "DIFF_100"
+		(property "Net Class" "DIFF_100"
 			(at 335.026 170.434 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10391,7 +10391,7 @@
 			(justify right bottom)
 		)
 		(uuid "fb6be87e-b0ed-4656-a0b6-b2b9e3a0cf41")
-		(property "Netclass" "DIFF_100"
+		(property "Net Class" "DIFF_100"
 			(at 335.026 167.894 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10413,7 +10413,7 @@
 			(justify left bottom)
 		)
 		(uuid "fb998a62-b4ad-4588-8ed9-ce887d7fe35f")
-		(property "Netclass" "DIFF_100"
+		(property "Net Class" "DIFF_100"
 			(at 282.956 164.084 0)
 			(show_name no)
 			(do_not_autoplace no)
