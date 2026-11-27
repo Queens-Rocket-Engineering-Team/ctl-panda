@@ -489,6 +489,7 @@
       "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -563,7 +564,7 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
+    "net_colors": {},
     "netclass_assignments": {
       "/STM32 Breakout/D_N": [
         "DIFF_90"
@@ -768,7 +769,7 @@
         "uuid": "226c5870-4123-4efa-a2b3-b42d02f59bb7"
       }
     ],
-    "used_designators": "#PWR64-65,#PWR72-73,#PWR80,#PWR151-207,D50-61,R22,R75,R82-102,C22,C69-94",
+    "used_designators": "#PWR64-65,#PWR72-73,#PWR80-81,#PWR88-89,#PWR96-97,#PWR112-113,#PWR120-121,#PWR151-238,C22,C69-100,D7,D11-12,D16-17,D21-22,D26,D50-61,J7-12,Q5-6,R22,R75,R82-152,U5,U14-20",
     "variants": []
   },
   "sheets": [
@@ -847,6 +848,30 @@
     [
       "a9e9d2ac-4d3b-46ea-a1b1-4103c30be662",
       "TC Frontend5"
+    ],
+    [
+      "9c231e52-38b9-4ee6-9ffe-fec02e964eab",
+      "Valve Control"
+    ],
+    [
+      "cf9e3440-05ef-40a5-aa6e-be930980ae06",
+      "Valve Controller 3"
+    ],
+    [
+      "ed93c1c3-8b63-4038-91b4-e11c44886262",
+      "Valve Controller 4"
+    ],
+    [
+      "6a54d598-94dd-4fe9-8fa7-0adb5f87df4e",
+      "Valve Controller 5"
+    ],
+    [
+      "ba2ae77a-83c9-40ad-bf51-93ab451f52ec",
+      "Valve Controller 1"
+    ],
+    [
+      "ea791fad-b428-4e72-8439-c87801fb4c4e",
+      "Valve Controller 2"
     ]
   ],
   "text_variables": {},

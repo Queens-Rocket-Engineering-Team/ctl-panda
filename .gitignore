@@ -1,6 +1,7 @@
 # Local backups
 .history/
 *-backups/
+*.bak
 
 # Cache
 fp-info-cache

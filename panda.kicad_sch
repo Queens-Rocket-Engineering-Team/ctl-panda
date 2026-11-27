@@ -968,6 +968,122 @@
 		)
 	)
 	(sheet
+		(at 40.005 116.205)
+		(size 37.465 23.495)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9c231e52-38b9-4ee6-9ffe-fec02e964eab")
+		(property "Sheetname" "Valve Control"
+			(at 40.005 115.4934 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "valve_control.kicad_sch"
+			(at 40.005 140.2846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "AVSAFE_CTL[1..8]" input
+			(at 40.005 118.745 180)
+			(uuid "ca0d80f8-ff8f-4701-ae65-7d8de6a44143")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "AV_CTL[1..12]" input
+			(at 40.005 122.555 180)
+			(uuid "40cdc809-3f85-4ada-995d-7053511bd92b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DIAG_EN[1..5]" input
+			(at 40.005 128.905 180)
+			(uuid "9b8d47e8-63ef-4d8a-b04f-0e030be6e0db")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SEH" input
+			(at 40.005 132.715 180)
+			(uuid "740b46b8-c078-45a2-aa1b-7acb3eedc66d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SEL" input
+			(at 40.005 136.525 180)
+			(uuid "d3e7016b-34d5-4596-8802-402e7cb402ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CS" output
+			(at 77.47 122.555 0)
+			(uuid "87d9e9d8-77f8-4f88-aa3f-706684223f23")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{FAULT}[1..5]" output
+			(at 77.47 118.745 0)
+			(uuid "1225f935-be4a-47f5-a52b-59681bd75ca8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "panda"
+				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7"
+					(page "20")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 176.53 97.79)
 		(size 53.34 40.64)
 		(exclude_from_sim no)
@@ -1024,7 +1140,7 @@
 		)
 	)
 	(sheet
-		(at 31.75 39.37)
+		(at 30.48 26.67)
 		(size 36.83 19.05)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1040,7 +1156,7 @@
 		)
 		(uuid "baaa8c25-ef05-4c1e-b681-81c7e32193ae")
 		(property "Sheetname" "Pressure Transducer ADC"
-			(at 31.75 38.6584 0)
+			(at 30.48 25.9584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1051,7 +1167,7 @@
 			)
 		)
 		(property "Sheetfile" "pt_adc.kicad_sch"
-			(at 31.75 59.0046 0)
+			(at 30.48 46.3046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1070,7 +1186,7 @@
 		)
 	)
 	(sheet
-		(at 31.75 73.66)
+		(at 30.48 60.96)
 		(size 36.83 19.05)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1086,7 +1202,7 @@
 		)
 		(uuid "c98ea09c-2573-46b6-aac8-2f63214ea4bd")
 		(property "Sheetname" "Thermocouple ADC"
-			(at 31.75 72.9484 0)
+			(at 30.48 60.2484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1097,7 +1213,7 @@
 			)
 		)
 		(property "Sheetfile" "tc_adc.kicad_sch"
-			(at 31.75 93.2946 0)
+			(at 30.48 80.5946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

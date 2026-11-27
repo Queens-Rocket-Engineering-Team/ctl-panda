@@ -1,5 +1,4 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "LM66200DRLR") (type "KiCad") (uri "${KIPRJMOD}/libraries/LM66200DRLR.kicad_sym") (options "") (descr ""))
-	(lib (name "ADS124S08") (type "KiCad") (uri "${KIPRJMOD}/libraries/ADS124S08.kicad_sym") (options "") (descr ""))
+	(lib (name "PANDA") (type "KiCad") (uri "${KIPRJMOD}/libraries/") (options "") (descr ""))
 )
