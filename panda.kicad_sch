@@ -253,7 +253,7 @@
 	)
 	(rectangle
 		(start 22.86 182.88)
-		(end 102.87 223.52)
+		(end 113.03 223.52)
 		(stroke
 			(width 0)
 			(type default)
@@ -444,13 +444,13 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 199.39) (xy 100.33 199.39)
+			(xy 27.94 205.74) (xy 45.72 205.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3523ed13-d84e-47e3-970f-735ab8ab5664")
+		(uuid "3680466b-1c6c-469a-8bfb-04ee2e6d0763")
 	)
 	(wire
 		(pts
@@ -512,16 +512,6 @@
 		)
 		(uuid "7c06a8a7-c102-451a-91ff-c0749844c836")
 	)
-	(bus
-		(pts
-			(xy 27.94 205.74) (xy 45.72 205.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "88f11a43-4261-4e18-9767-92fd6208fa2d")
-	)
 	(wire
 		(pts
 			(xy 41.91 55.88) (xy 36.83 55.88)
@@ -551,6 +541,16 @@
 			(type default)
 		)
 		(uuid "9d66c09f-b438-4345-a605-c4e9bcb2374d")
+	)
+	(bus
+		(pts
+			(xy 80.01 199.39) (xy 105.41 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad538559-add4-4821-b9e3-4bffb0f1104d")
 	)
 	(wire
 		(pts
@@ -624,7 +624,7 @@
 	)
 	(bus
 		(pts
-			(xy 80.01 195.58) (xy 100.33 195.58)
+			(xy 80.01 195.58) (xy 105.41 195.58)
 		)
 		(stroke
 			(width 0)
@@ -713,7 +713,7 @@
 		(uuid "f6b859df-da1d-4822-b92a-124aa322375c")
 	)
 	(label "AV_~{FAULT}[1..5]"
-		(at 100.33 195.58 180)
+		(at 105.41 195.58 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -721,16 +721,6 @@
 			(justify right bottom)
 		)
 		(uuid "003cd947-4d1e-45b6-9fd3-9af602c47f44")
-	)
-	(label "DIAG_EN[1..5]"
-		(at 27.94 205.74 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "086382f3-72a6-47dd-b1d5-6d01b6c4158b")
 	)
 	(label "PT_ADC_DRDY"
 		(at 82.55 30.48 180)
@@ -882,8 +872,8 @@
 		)
 		(uuid "9d928793-1c5c-4653-ac26-b3f5e6f96243")
 	)
-	(label "AV_CURRENT_SENSE"
-		(at 100.33 199.39 180)
+	(label "AV_CURRENT_SENSE[1..5]"
+		(at 105.41 199.39 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -891,6 +881,16 @@
 			(justify right bottom)
 		)
 		(uuid "bc8ad361-3ece-41a7-9ac3-dd33a05b9e47")
+	)
+	(label "AV_DIAG_EN"
+		(at 27.94 205.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bc8edf81-3b43-4871-8a28-0402557f6265")
 	)
 	(label "AUX_~{CS}"
 		(at 31.75 147.32 0)
@@ -902,7 +902,7 @@
 		)
 		(uuid "ddc4494c-6af8-4052-b018-095ddf20cc5b")
 	)
-	(label "~{SYNC}{slash}~{RESET}_PT"
+	(label "PT_~{SYNC}{slash}~{RESET}"
 		(at 20.32 34.29 0)
 		(effects
 			(font
@@ -1818,7 +1818,7 @@
 	)
 	(sheet
 		(at 45.72 193.04)
-		(size 34.29 22.86)
+		(size 34.29 24.13)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1844,7 +1844,7 @@
 			)
 		)
 		(property "Sheetfile" "valve_control.kicad_sch"
-			(at 45.72 217.1196 0)
+			(at 45.72 217.7546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1874,16 +1874,6 @@
 				(justify left)
 			)
 		)
-		(pin "DIAG_EN[1..5]" input
-			(at 45.72 205.74 180)
-			(uuid "9b8d47e8-63ef-4d8a-b04f-0e030be6e0db")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "SEH" input
 			(at 45.72 209.55 180)
 			(uuid "740b46b8-c078-45a2-aa1b-7acb3eedc66d")
@@ -1904,16 +1894,6 @@
 				(justify left)
 			)
 		)
-		(pin "CS" output
-			(at 80.01 199.39 0)
-			(uuid "87d9e9d8-77f8-4f88-aa3f-706684223f23")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "~{FAULT}[1..5]" output
 			(at 80.01 195.58 0)
 			(uuid "1225f935-be4a-47f5-a52b-59681bd75ca8")
@@ -1922,6 +1902,26 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "CS[1..5]" output
+			(at 80.01 199.39 0)
+			(uuid "96ee15e8-b22c-449a-b21c-2e3fe1b506d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DIAG_EN" input
+			(at 45.72 205.74 180)
+			(uuid "16150eca-1528-489c-aec3-a1e6c78d00c6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
