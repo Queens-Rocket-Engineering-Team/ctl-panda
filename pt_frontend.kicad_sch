@@ -1311,6 +1311,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Use C0G CM caps"
+		(exclude_from_sim no)
+		(at 177.8 115.062 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "17ccdba4-d7d0-4830-acd6-9e2edab31ce0")
+	)
 	(text "~16kHz cutoff differential\nUsing 100 ohm resistance instead\nof the recommended 1k as the\nads131m0x input resistance is 330k"
 		(exclude_from_sim no)
 		(at 188.976 103.378 0)
@@ -2114,7 +2125,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10nF"
+		(property "Value" "10nF C0G"
 			(at 167.64 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4487,7 +4498,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10nF"
+		(property "Value" "10nF C0G"
 			(at 167.64 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)

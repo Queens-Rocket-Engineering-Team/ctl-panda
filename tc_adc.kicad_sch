@@ -3759,7 +3759,7 @@
 		)
 		(uuid "fe0674c0-73e7-4c59-931d-68d910b90f33")
 	)
-	(label "ADC_N5"
+	(label "ADC_5_N"
 		(at 130.81 100.33 0)
 		(effects
 			(font
@@ -3769,7 +3769,7 @@
 		)
 		(uuid "028368f6-8eca-46a1-aa4d-6f5271cca8ed")
 	)
-	(label "ADC_P6"
+	(label "ADC_6_P"
 		(at 123.19 113.03 180)
 		(effects
 			(font
@@ -3799,7 +3799,7 @@
 		)
 		(uuid "2e147d68-aa9e-41fe-8a05-9cc79d320a65")
 	)
-	(label "ADC_P4"
+	(label "ADC_4_P"
 		(at 130.81 85.09 0)
 		(effects
 			(font
@@ -3819,7 +3819,7 @@
 		)
 		(uuid "36cd7068-ad22-42b9-926a-6abfdc52708c")
 	)
-	(label "ADC_P5"
+	(label "ADC_5_P"
 		(at 130.81 90.17 0)
 		(effects
 			(font
@@ -3829,7 +3829,7 @@
 		)
 		(uuid "3c11c951-1719-4a58-bd8e-caae469a2ad7")
 	)
-	(label "ADC_N1"
+	(label "ADC_1_N"
 		(at 130.81 115.57 0)
 		(effects
 			(font
@@ -3849,7 +3849,7 @@
 		)
 		(uuid "4e5f1ae4-b96c-46f4-948a-ebe81f14ac04")
 	)
-	(label "ADC_P1"
+	(label "ADC_1_P"
 		(at 123.19 74.93 180)
 		(effects
 			(font
@@ -3889,7 +3889,7 @@
 		)
 		(uuid "7838c3d1-7e22-4b94-97d5-6b75b85c87ee")
 	)
-	(label "ADC_N3"
+	(label "ADC_3_N"
 		(at 123.19 92.71 180)
 		(effects
 			(font
@@ -3909,7 +3909,7 @@
 		)
 		(uuid "7ca848c0-6227-4e41-8390-efff6d2cc15f")
 	)
-	(label "ADC_P2"
+	(label "ADC_2_P"
 		(at 130.81 77.47 0)
 		(effects
 			(font
@@ -3919,7 +3919,7 @@
 		)
 		(uuid "80e25bd5-0903-4586-b84c-7f8fb6b7d153")
 	)
-	(label "ADC_N6"
+	(label "ADC_6_N"
 		(at 123.19 115.57 180)
 		(effects
 			(font
@@ -3939,7 +3939,7 @@
 		)
 		(uuid "82e44e76-2a0d-4931-bfa9-0ed1567c4e23")
 	)
-	(label "ADC_N2"
+	(label "ADC_2_N"
 		(at 130.81 113.03 0)
 		(effects
 			(font
@@ -3989,7 +3989,7 @@
 		)
 		(uuid "94cfe15a-fdac-4dfc-9319-a09526488bbd")
 	)
-	(label "ADC_N3"
+	(label "ADC_3_N"
 		(at 130.81 107.95 0)
 		(effects
 			(font
@@ -3999,7 +3999,7 @@
 		)
 		(uuid "971e65de-ab43-4cdd-9992-1afa13568201")
 	)
-	(label "ADC_N6"
+	(label "ADC_6_N"
 		(at 130.81 97.79 0)
 		(effects
 			(font
@@ -4039,7 +4039,7 @@
 		)
 		(uuid "a12ae1d7-a1d8-4227-814a-f95230c142b9")
 	)
-	(label "ADC_P6"
+	(label "ADC_6_P"
 		(at 130.81 92.71 0)
 		(effects
 			(font
@@ -4049,7 +4049,7 @@
 		)
 		(uuid "a25caa56-af4d-496d-9d6a-59a76bdc056b")
 	)
-	(label "ADC_N1"
+	(label "ADC_1_N"
 		(at 123.19 77.47 180)
 		(effects
 			(font
@@ -4069,7 +4069,7 @@
 		)
 		(uuid "a8e86c95-4a91-47e8-9639-0296e0c17306")
 	)
-	(label "ADC_P3"
+	(label "ADC_3_P"
 		(at 123.19 90.17 180)
 		(effects
 			(font
@@ -4089,7 +4089,7 @@
 		)
 		(uuid "abee8988-ffa4-4665-8ae7-ba1fddb88d5b")
 	)
-	(label "ADC_N2"
+	(label "ADC_2_N"
 		(at 123.19 85.09 180)
 		(effects
 			(font
@@ -4129,7 +4129,7 @@
 		)
 		(uuid "c0f8d994-236b-4749-a4ca-9fbede504618")
 	)
-	(label "ADC_N4"
+	(label "ADC_4_N"
 		(at 123.19 100.33 180)
 		(effects
 			(font
@@ -4159,7 +4159,7 @@
 		)
 		(uuid "c9b3bb77-93b1-4ec7-9dd4-2e96537aa0ad")
 	)
-	(label "ADC_N5"
+	(label "ADC_5_N"
 		(at 123.19 107.95 180)
 		(effects
 			(font
@@ -4209,7 +4209,7 @@
 		)
 		(uuid "d6a5852d-f752-4023-bd59-60f16487a86b")
 	)
-	(label "ADC_P2"
+	(label "ADC_2_P"
 		(at 123.19 82.55 180)
 		(effects
 			(font
@@ -4219,7 +4219,7 @@
 		)
 		(uuid "dbc99504-10fd-40e9-bcf9-e03036c2cf04")
 	)
-	(label "ADC_P5"
+	(label "ADC_5_P"
 		(at 123.19 105.41 180)
 		(effects
 			(font
@@ -4229,7 +4229,7 @@
 		)
 		(uuid "dfe2515d-f4f1-4f28-a6af-0e772af561d0")
 	)
-	(label "ADC_P3"
+	(label "ADC_3_P"
 		(at 130.81 82.55 0)
 		(effects
 			(font
@@ -4249,7 +4249,7 @@
 		)
 		(uuid "e61f70e7-740e-49d5-8599-a651d39400ce")
 	)
-	(label "ADC_P1"
+	(label "ADC_1_P"
 		(at 130.81 74.93 0)
 		(effects
 			(font
@@ -4259,7 +4259,7 @@
 		)
 		(uuid "e7fbcd79-39cd-4229-b9c4-41829bf4d7a6")
 	)
-	(label "ADC_N4"
+	(label "ADC_4_N"
 		(at 130.81 105.41 0)
 		(effects
 			(font
@@ -4269,7 +4269,7 @@
 		)
 		(uuid "ef87eabc-cf21-40a0-bea0-500d0ef24980")
 	)
-	(label "ADC_P4"
+	(label "ADC_4_P"
 		(at 123.19 97.79 180)
 		(effects
 			(font
@@ -6496,7 +6496,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "1a2b44b7-951b-411f-b62d-183d9c82695a")
-		(property "Sheetname" "TC Frontend2"
+		(property "Sheetname" "Diff Frontend 3"
 			(at 91.44 88.1884 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6507,7 +6507,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "tc_frontend.kicad_sch"
+		(property "Sheetfile" "diff_frontend.kicad_sch"
 			(at 91.44 94.5646 0)
 			(hide yes)
 			(show_name no)
@@ -6583,7 +6583,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "2bcb160a-b138-4bee-b2e4-e4ce93d420f9")
-		(property "Sheetname" "TC Frontend3"
+		(property "Sheetname" "Diff Frontend 4"
 			(at 91.44 95.8084 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6594,7 +6594,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "tc_frontend.kicad_sch"
+		(property "Sheetfile" "diff_frontend.kicad_sch"
 			(at 91.44 102.1846 0)
 			(hide yes)
 			(show_name no)
@@ -6670,7 +6670,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "3085221d-3e6c-4f8c-9f0c-dd34119d0a2e")
-		(property "Sheetname" "TC Frontend"
+		(property "Sheetname" "Diff Frontend 1"
 			(at 91.44 72.9484 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6681,7 +6681,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "tc_frontend.kicad_sch"
+		(property "Sheetfile" "diff_frontend.kicad_sch"
 			(at 91.44 79.3246 0)
 			(hide yes)
 			(show_name no)
@@ -6757,7 +6757,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "a9e9d2ac-4d3b-46ea-a1b1-4103c30be662")
-		(property "Sheetname" "TC Frontend5"
+		(property "Sheetname" "Diff Frontend 6"
 			(at 91.44 111.0484 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6768,7 +6768,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "tc_frontend.kicad_sch"
+		(property "Sheetfile" "diff_frontend.kicad_sch"
 			(at 91.44 117.4246 0)
 			(hide yes)
 			(show_name no)
@@ -6844,7 +6844,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "bb2f0702-cbbe-4ac1-b297-36d4f5cb38e0")
-		(property "Sheetname" "TC Frontend1"
+		(property "Sheetname" "Diff Frontend 2"
 			(at 91.44 80.5684 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6855,7 +6855,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "tc_frontend.kicad_sch"
+		(property "Sheetfile" "diff_frontend.kicad_sch"
 			(at 91.44 86.9446 0)
 			(hide yes)
 			(show_name no)
@@ -6931,7 +6931,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "ef2ae698-6b4d-4b40-a0b9-5de9c8dfca45")
-		(property "Sheetname" "TC Frontend4"
+		(property "Sheetname" "Diff Frontend 5"
 			(at 91.44 103.4284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6942,7 +6942,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "tc_frontend.kicad_sch"
+		(property "Sheetfile" "diff_frontend.kicad_sch"
 			(at 91.44 109.8046 0)
 			(hide yes)
 			(show_name no)

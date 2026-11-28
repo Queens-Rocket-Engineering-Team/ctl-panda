@@ -775,7 +775,7 @@
         "uuid": "226c5870-4123-4efa-a2b3-b42d02f59bb7"
       }
     ],
-    "used_designators": "#PWR64-65,#PWR72-73,#PWR80-81,#PWR88-89,#PWR96-97,#PWR104-105,#PWR112-113,#PWR120-121,#PWR151-315,C22,C69-131,D7,D11-12,D16-17,D21-22,D26-27,D31-32,D36-37,D41-42,D46-47,D50-76,F10-17,J7-12,Q5-6,R22,R75,R82-207,U5,U14-24",
+    "used_designators": "#PWR56,#PWR64-65,#PWR72-73,#PWR80-81,#PWR88-89,#PWR96-97,#PWR104-105,#PWR112-113,#PWR120-121,#PWR151-347,C22,C69-143,D7,D11-12,D16-17,D21-22,D26-27,D31-32,D36-37,D41-42,D46-47,D50-100,F10-17,J7-20,Q5-6,R22,R75,R82-217,U5,U14-25",
     "variants": []
   },
   "sheets": [
@@ -797,35 +797,35 @@
     ],
     [
       "fec98204-7618-40ec-841b-17b6f5be0543",
-      "ADS131M08_AIN0"
+      "PT Frontend 1"
     ],
     [
       "d2cda848-de2c-415c-a604-b2410cd00c70",
-      "ADS131M08_AIN1"
+      "PT Frontend 2"
     ],
     [
       "8361a8de-d9ae-4b49-b50a-90421b9c1f23",
-      "ADS131M08_AIN2"
+      "PT Frontend 3"
     ],
     [
       "cfa3143d-3b7f-422d-947c-768ee7ef4968",
-      "ADS131M08_AIN3"
+      "PT Frontend 4"
     ],
     [
       "cd70d28e-52c6-400b-a943-4f07a7d997b9",
-      "ADS131M08_AIN4"
+      "PT Frontend 5"
     ],
     [
       "1be6ca62-e5c5-46c4-9daf-9accdb2e3735",
-      "ADS131M08_AIN5"
+      "PT Frontend 6"
     ],
     [
       "a041bffb-a62e-40c4-ac69-658049243ef4",
-      "ADS131M08_AIN6"
+      "PT Frontend 7"
     ],
     [
       "858bb7d5-a0c0-43c7-b3b2-5d4cfc3c77ec",
-      "ADS131M08_AIN7"
+      "PT Frontend 8"
     ],
     [
       "c98ea09c-2573-46b6-aac8-2f63214ea4bd",
@@ -833,27 +833,27 @@
     ],
     [
       "3085221d-3e6c-4f8c-9f0c-dd34119d0a2e",
-      "TC Frontend"
+      "Diff Frontend 1"
     ],
     [
       "bb2f0702-cbbe-4ac1-b297-36d4f5cb38e0",
-      "TC Frontend1"
+      "Diff Frontend 2"
     ],
     [
       "1a2b44b7-951b-411f-b62d-183d9c82695a",
-      "TC Frontend2"
+      "Diff Frontend 3"
     ],
     [
       "2bcb160a-b138-4bee-b2e4-e4ce93d420f9",
-      "TC Frontend3"
+      "Diff Frontend 4"
     ],
     [
       "ef2ae698-6b4d-4b40-a0b9-5de9c8dfca45",
-      "TC Frontend4"
+      "Diff Frontend 5"
     ],
     [
       "a9e9d2ac-4d3b-46ea-a1b1-4103c30be662",
-      "TC Frontend5"
+      "Diff Frontend 6"
     ],
     [
       "9c231e52-38b9-4ee6-9ffe-fec02e964eab",
@@ -885,35 +885,47 @@
     ],
     [
       "a041bffb-a62e-40c4-ac69-658049243ef4",
-      "ADS131M08_AIN6"
+      "PT Frontend 7"
     ],
     [
       "858bb7d5-a0c0-43c7-b3b2-5d4cfc3c77ec",
-      "ADS131M08_AIN7"
+      "PT Frontend 8"
     ],
     [
       "cfa3143d-3b7f-422d-947c-768ee7ef4968",
-      "ADS131M08_AIN3"
+      "PT Frontend 4"
     ],
     [
       "8361a8de-d9ae-4b49-b50a-90421b9c1f23",
-      "ADS131M08_AIN2"
+      "PT Frontend 3"
     ],
     [
       "1be6ca62-e5c5-46c4-9daf-9accdb2e3735",
-      "ADS131M08_AIN5"
+      "PT Frontend 6"
     ],
     [
       "cd70d28e-52c6-400b-a943-4f07a7d997b9",
-      "ADS131M08_AIN4"
+      "PT Frontend 5"
     ],
     [
       "fec98204-7618-40ec-841b-17b6f5be0543",
-      "ADS131M08_AIN0"
+      "PT Frontend 1"
     ],
     [
       "d2cda848-de2c-415c-a604-b2410cd00c70",
-      "ADS131M08_AIN1"
+      "PT Frontend 2"
+    ],
+    [
+      "0c7ec41b-a04e-422f-bbc1-6b8842a16df9",
+      "Auxiliary ADC"
+    ],
+    [
+      "a4568038-518f-4a1e-812d-428c0d7664cd",
+      "Diff Frontend 1"
+    ],
+    [
+      "b878c5e8-1ce0-4a2b-a13c-1fa3974e2246",
+      "Diff Frontend 2"
     ]
   ],
   "text_variables": {},
