@@ -5,11 +5,12 @@
 	(uuid "226c5870-4123-4efa-a2b3-b42d02f59bb7")
 	(paper "A3")
 	(title_block
-		(title "PANDA")
-		(date "2026-09-20")
+		(title "${SHEETNAME}")
+		(date "2026-11-28")
 		(rev "4.0.0")
 		(company "Queen's Rocket Engineering Team")
 		(comment 1 "Propulsion Actuation and Data Acquisition")
+		(comment 2 "PANDA")
 	)
 	(lib_symbols
 		(symbol "Mechanical:MountingHole_Pad"

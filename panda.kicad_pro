@@ -572,28 +572,16 @@
       "/STM32 Breakout/D_P": [
         "DIFF_90"
       ],
-      "/STM32 Breakout/RD_N": [
+      "/STM32 Breakout/Ethernet/RX_N": [
         "DIFF_100"
       ],
-      "/STM32 Breakout/RD_P": [
+      "/STM32 Breakout/Ethernet/RX_P": [
         "DIFF_100"
       ],
-      "/STM32 Breakout/RX_N": [
+      "/STM32 Breakout/Ethernet/TX_N": [
         "DIFF_100"
       ],
-      "/STM32 Breakout/RX_P": [
-        "DIFF_100"
-      ],
-      "/STM32 Breakout/TD_N": [
-        "DIFF_100"
-      ],
-      "/STM32 Breakout/TD_P": [
-        "DIFF_100"
-      ],
-      "/STM32 Breakout/TX_N": [
-        "DIFF_100"
-      ],
-      "/STM32 Breakout/TX_P": [
+      "/STM32 Breakout/Ethernet/TX_P": [
         "DIFF_100"
       ],
       "/STM32 Breakout/USB_N": [
@@ -775,7 +763,7 @@
         "uuid": "226c5870-4123-4efa-a2b3-b42d02f59bb7"
       }
     ],
-    "used_designators": "#PWR56,#PWR64-65,#PWR72-73,#PWR80-81,#PWR88-89,#PWR96-97,#PWR104-105,#PWR112-113,#PWR120-121,#PWR151-362,C22,C69-143,D7,D11-12,D16-17,D21-22,D26-27,D31-32,D36-37,D41-42,D46-47,D50-105,F10-17,J7-20,Q5-6,R22,R75,R82-227,U5,U14-25",
+    "used_designators": "#PWR56,#PWR64-65,#PWR72-73,#PWR80-81,#PWR88-89,#PWR96-97,#PWR104-105,#PWR112-113,#PWR120-121,#PWR138-140,#PWR151-384,C22,C62-65,C69-155,D7,D11-12,D16-17,D21-22,D26-27,D31-32,D36-37,D41-42,D46-47,D50-105,F10-17,J7-20,Q5-6,R22,R75,R82-253,U5,U12-28,Y2-3",
     "variants": []
   },
   "sheets": [
@@ -926,6 +914,10 @@
     [
       "b878c5e8-1ce0-4a2b-a13c-1fa3974e2246",
       "Diff Frontend 2"
+    ],
+    [
+      "bc767055-b3c6-4a6a-a966-1f8bff692aba",
+      "Ethernet"
     ]
   ],
   "text_variables": {},

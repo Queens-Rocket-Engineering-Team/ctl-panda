@@ -5,11 +5,12 @@
 	(uuid "936199fd-7e49-4734-a2ef-dd7d42ccdc61")
 	(paper "A3")
 	(title_block
-		(title "PANDA")
-		(date "2026-09-20")
+		(title "${SHEETNAME}")
+		(date "2026-11-28")
 		(rev "4.0.0")
 		(company "Queen's Rocket Engineering Team")
 		(comment 1 "Propulsion Actuation and Data Acquisition")
+		(comment 2 "PANDA")
 	)
 	(lib_symbols
 		(symbol "Connector:TestPoint"
