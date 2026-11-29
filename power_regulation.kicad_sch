@@ -7657,7 +7657,7 @@
 			)
 		)
 	)
-	(hierarchical_label "SAFE_24V_CTL"
+	(hierarchical_label "SAFE_24_EN"
 		(shape input)
 		(at 115.57 247.65 0)
 		(effects

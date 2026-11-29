@@ -3092,7 +3092,7 @@
 		)
 		(uuid "20ac860b-f910-4ee4-a0c6-edada16683ff")
 	)
-	(label "3.0V_AVDD"
+	(label "3.0_AVDD"
 		(at 210.82 81.28 180)
 		(effects
 			(font
@@ -3272,7 +3272,7 @@
 		)
 		(uuid "ef478e8e-b377-464b-a9e1-61bf2e756ca0")
 	)
-	(label "3.0V_AVDD"
+	(label "3.0_AVDD"
 		(at 175.26 106.68 0)
 		(effects
 			(font

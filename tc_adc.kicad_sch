@@ -2433,7 +2433,7 @@
 		)
 	)
 	(rectangle
-		(start 72.39 180.34)
+		(start 44.45 180.34)
 		(end 163.83 241.3)
 		(stroke
 			(width 0)
@@ -2541,6 +2541,15 @@
 		(uuid "853f133a-7ae5-43a0-bce4-eef20239f82b")
 	)
 	(bus_entry
+		(at 66.04 210.82)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "028ce259-54b7-4b9e-a60a-81a7b4052862")
+	)
+	(bus_entry
 		(at 287.02 124.46)
 		(size -2.54 2.54)
 		(stroke
@@ -2548,6 +2557,15 @@
 			(type default)
 		)
 		(uuid "2826b551-5a38-4ac7-bb30-d328f87b4649")
+	)
+	(bus_entry
+		(at 73.66 210.82)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f556053-0aa1-44b3-ba5e-3f62958d3811")
 	)
 	(bus_entry
 		(at 287.02 114.3)
@@ -2887,6 +2905,16 @@
 		)
 		(uuid "380f480c-f67b-4f83-bdb3-cede1eab6222")
 	)
+	(bus
+		(pts
+			(xy 63.5 210.82) (xy 73.66 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3862c87c-37ff-48dc-8842-6be69d0c043c")
+	)
 	(wire
 		(pts
 			(xy 168.91 149.86) (xy 177.8 149.86)
@@ -3069,16 +3097,6 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 215.9) (xy 97.79 215.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "571d666b-3278-4274-9c46-82e5ce231c11")
-	)
-	(wire
-		(pts
 			(xy 168.91 147.32) (xy 177.8 147.32)
 		)
 		(stroke
@@ -3106,6 +3124,16 @@
 			(type default)
 		)
 		(uuid "583e2f8d-4a88-451a-aa6c-11247af9b57d")
+	)
+	(wire
+		(pts
+			(xy 76.2 213.36) (xy 109.22 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59a5dff8-85dd-454e-9464-1f8deeabe76a")
 	)
 	(wire
 		(pts
@@ -3166,16 +3194,6 @@
 			(type default)
 		)
 		(uuid "63bd06d1-9380-455f-8f35-b3f993bd1c00")
-	)
-	(wire
-		(pts
-			(xy 90.17 213.36) (xy 109.22 213.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63faabbb-7ad8-43e4-8604-2e402a67a9c3")
 	)
 	(wire
 		(pts
@@ -3306,6 +3324,16 @@
 			(type default)
 		)
 		(uuid "858d42cf-f62c-4832-bc20-058470d2a48d")
+	)
+	(wire
+		(pts
+			(xy 68.58 213.36) (xy 71.12 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86fe559c-b495-4250-89be-22752a87c04e")
 	)
 	(wire
 		(pts
@@ -3689,6 +3717,16 @@
 	)
 	(wire
 		(pts
+			(xy 71.12 215.9) (xy 97.79 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e908ae5c-c61c-49ac-832b-6569266ac6be")
+	)
+	(wire
+		(pts
 			(xy 121.92 128.27) (xy 129.54 128.27)
 		)
 		(stroke
@@ -3777,6 +3815,16 @@
 		)
 		(uuid "028368f6-8eca-46a1-aa4d-6f5271cca8ed")
 	)
+	(label "CJC.SCL"
+		(at 85.09 215.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "04c669dd-9684-4959-a52c-1bc0efa29418")
+	)
 	(label "ADC_6_P"
 		(at 177.8 162.56 180)
 		(effects
@@ -3856,6 +3904,16 @@
 			(justify right bottom)
 		)
 		(uuid "4e5f1ae4-b96c-46f4-948a-ebe81f14ac04")
+	)
+	(label "CJC.SDA"
+		(at 85.09 213.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "51ff1d11-dd9b-4a9e-9342-8e3c384e03ad")
 	)
 	(label "ADC_1_P"
 		(at 177.8 124.46 180)
@@ -4307,28 +4365,6 @@
 		)
 		(uuid "f9c316f7-8e3e-4c94-ab19-f308c036959c")
 	)
-	(hierarchical_label "CJC_SCL"
-		(shape input)
-		(at 90.17 215.9 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0fb18dc6-65e4-4e15-81d6-3d9f69a808b7")
-	)
-	(hierarchical_label "CJC_SDA"
-		(shape bidirectional)
-		(at 90.17 213.36 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "18f8501b-2777-426b-a9c8-ddf8e59b495d")
-	)
 	(hierarchical_label "SPI{SPI}"
 		(shape bidirectional)
 		(at 288.29 114.3 0)
@@ -4362,6 +4398,17 @@
 		)
 		(uuid "4b5b0d29-28f9-4e7d-a70c-e5ed96db9115")
 	)
+	(hierarchical_label "CJC{I2C}"
+		(shape bidirectional)
+		(at 63.5 210.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6faee950-047f-4a80-8de4-5b61fcf90d24")
+	)
 	(hierarchical_label "~{DRDY}"
 		(shape output)
 		(at 248.92 132.08 0)
@@ -4373,7 +4420,7 @@
 		)
 		(uuid "d4897684-92c4-4b68-ad2c-fefd008651f3")
 	)
-	(hierarchical_label "RESET"
+	(hierarchical_label "~{RESET}"
 		(shape input)
 		(at 232.41 113.03 0)
 		(effects

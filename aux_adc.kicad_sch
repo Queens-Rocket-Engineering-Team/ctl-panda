@@ -2684,7 +2684,7 @@
 		)
 		(uuid "6dba25cf-43ac-4e7f-bfe1-461064bff4d2")
 	)
-	(hierarchical_label "RESET"
+	(hierarchical_label "~{RESET}"
 		(shape input)
 		(at 234.95 109.22 0)
 		(effects
