@@ -763,7 +763,7 @@
         "uuid": "226c5870-4123-4efa-a2b3-b42d02f59bb7"
       }
     ],
-    "used_designators": "#PWR56,#PWR64-65,#PWR72-73,#PWR80-81,#PWR88-89,#PWR96-97,#PWR104-105,#PWR112-113,#PWR120-121,#PWR138-140,#PWR151-384,C22,C62-65,C69-155,D7,D11-12,D16-17,D21-22,D26-27,D31-32,D36-37,D41-42,D46-47,D50-105,F10-17,J7-20,Q5-6,R22,R75,R82-253,U5,U12-28,Y2-3",
+    "used_designators": "#PWR1-409,C1-157,D1-169,F1-17,H1-4,J1-20,K1,L1-2,Q1-6,R1-253,TP1-3,U1-29,Y1-3",
     "variants": []
   },
   "sheets": [
@@ -780,8 +780,48 @@
       "STM32 Breakout"
     ],
     [
+      "bc767055-b3c6-4a6a-a966-1f8bff692aba",
+      "Ethernet"
+    ],
+    [
       "baaa8c25-ef05-4c1e-b681-81c7e32193ae",
       "Pressure Transducer ADC 1"
+    ],
+    [
+      "fec98204-7618-40ec-841b-17b6f5be0543",
+      "PT Frontend 1"
+    ],
+    [
+      "d2cda848-de2c-415c-a604-b2410cd00c70",
+      "PT Frontend 2"
+    ],
+    [
+      "8361a8de-d9ae-4b49-b50a-90421b9c1f23",
+      "PT Frontend 3"
+    ],
+    [
+      "cfa3143d-3b7f-422d-947c-768ee7ef4968",
+      "PT Frontend 4"
+    ],
+    [
+      "cd70d28e-52c6-400b-a943-4f07a7d997b9",
+      "PT Frontend 5"
+    ],
+    [
+      "1be6ca62-e5c5-46c4-9daf-9accdb2e3735",
+      "PT Frontend 6"
+    ],
+    [
+      "a041bffb-a62e-40c4-ac69-658049243ef4",
+      "PT Frontend 7"
+    ],
+    [
+      "858bb7d5-a0c0-43c7-b3b2-5d4cfc3c77ec",
+      "PT Frontend 8"
+    ],
+    [
+      "15d8ff7f-71e7-4957-afde-c0fc8bcd9c01",
+      "Pressure Transducer ADC 2"
     ],
     [
       "fec98204-7618-40ec-841b-17b6f5be0543",
@@ -844,66 +884,6 @@
       "Diff Frontend 6"
     ],
     [
-      "9c231e52-38b9-4ee6-9ffe-fec02e964eab",
-      "Valve Control"
-    ],
-    [
-      "cf9e3440-05ef-40a5-aa6e-be930980ae06",
-      "Valve Controller 3"
-    ],
-    [
-      "ed93c1c3-8b63-4038-91b4-e11c44886262",
-      "Valve Controller 4"
-    ],
-    [
-      "6a54d598-94dd-4fe9-8fa7-0adb5f87df4e",
-      "Valve Controller 5"
-    ],
-    [
-      "ba2ae77a-83c9-40ad-bf51-93ab451f52ec",
-      "Valve Controller 1"
-    ],
-    [
-      "ea791fad-b428-4e72-8439-c87801fb4c4e",
-      "Valve Controller 2"
-    ],
-    [
-      "15d8ff7f-71e7-4957-afde-c0fc8bcd9c01",
-      "Pressure Transducer ADC 2"
-    ],
-    [
-      "a041bffb-a62e-40c4-ac69-658049243ef4",
-      "PT Frontend 7"
-    ],
-    [
-      "858bb7d5-a0c0-43c7-b3b2-5d4cfc3c77ec",
-      "PT Frontend 8"
-    ],
-    [
-      "cfa3143d-3b7f-422d-947c-768ee7ef4968",
-      "PT Frontend 4"
-    ],
-    [
-      "8361a8de-d9ae-4b49-b50a-90421b9c1f23",
-      "PT Frontend 3"
-    ],
-    [
-      "1be6ca62-e5c5-46c4-9daf-9accdb2e3735",
-      "PT Frontend 6"
-    ],
-    [
-      "cd70d28e-52c6-400b-a943-4f07a7d997b9",
-      "PT Frontend 5"
-    ],
-    [
-      "fec98204-7618-40ec-841b-17b6f5be0543",
-      "PT Frontend 1"
-    ],
-    [
-      "d2cda848-de2c-415c-a604-b2410cd00c70",
-      "PT Frontend 2"
-    ],
-    [
       "0c7ec41b-a04e-422f-bbc1-6b8842a16df9",
       "Auxiliary ADC"
     ],
@@ -916,8 +896,28 @@
       "Diff Frontend 2"
     ],
     [
-      "bc767055-b3c6-4a6a-a966-1f8bff692aba",
-      "Ethernet"
+      "9c231e52-38b9-4ee6-9ffe-fec02e964eab",
+      "Valve Control"
+    ],
+    [
+      "ba2ae77a-83c9-40ad-bf51-93ab451f52ec",
+      "Valve Controller 1"
+    ],
+    [
+      "ea791fad-b428-4e72-8439-c87801fb4c4e",
+      "Valve Controller 2"
+    ],
+    [
+      "cf9e3440-05ef-40a5-aa6e-be930980ae06",
+      "Valve Controller 3"
+    ],
+    [
+      "ed93c1c3-8b63-4038-91b4-e11c44886262",
+      "Valve Controller 4"
+    ],
+    [
+      "6a54d598-94dd-4fe9-8fa7-0adb5f87df4e",
+      "Valve Controller 5"
     ]
   ],
   "text_variables": {},

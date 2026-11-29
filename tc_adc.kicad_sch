@@ -4395,7 +4395,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0566e260-b2e2-46bb-9945-4047957d4534")
-		(property "Reference" "R206"
+		(property "Reference" "R79"
 			(at 92.71 208.026 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4457,7 +4457,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(reference "R206")
+					(reference "R79")
 					(unit 1)
 				)
 			)
@@ -4474,7 +4474,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3435d873-c8ff-47a8-bdda-114853d1c030")
-		(property "Reference" "#PWR0146"
+		(property "Reference" "#PWR0145"
 			(at 199.39 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4534,7 +4534,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(reference "#PWR0146")
+					(reference "#PWR0145")
 					(unit 1)
 				)
 			)
@@ -4552,7 +4552,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "42c0b69d-9b8e-4820-ad14-f067f0bfe7f0")
-		(property "Reference" "C67"
+		(property "Reference" "C63"
 			(at 182.88 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4616,7 +4616,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(reference "C67")
+					(reference "C63")
 					(unit 1)
 				)
 			)
@@ -4634,7 +4634,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "480c0a82-0e04-42d9-b8b5-71f2ffe10bef")
-		(property "Reference" "C130"
+		(property "Reference" "C62"
 			(at 125.73 189.23 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4696,7 +4696,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(reference "C130")
+					(reference "C62")
 					(unit 1)
 				)
 			)
@@ -4713,7 +4713,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6bf2d755-e6cc-4915-aa99-7be73e7cc4cc")
-		(property "Reference" "U15"
+		(property "Reference" "U16"
 			(at 231.648 166.624 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4866,7 +4866,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(reference "U15")
+					(reference "U16")
 					(unit 1)
 				)
 			)
@@ -4995,7 +4995,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "82c27e91-38c5-453c-be33-f0cc87a65bb8")
-		(property "Reference" "R197"
+		(property "Reference" "R82"
 			(at 245.364 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5057,7 +5057,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(reference "R197")
+					(reference "R82")
 					(unit 1)
 				)
 			)
@@ -5074,7 +5074,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "96b6ddf1-4939-4e82-8e29-4015b5162937")
-		(property "Reference" "#PWR0148"
+		(property "Reference" "#PWR0144"
 			(at 186.69 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -5134,7 +5134,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(reference "#PWR0148")
+					(reference "#PWR0144")
 					(unit 1)
 				)
 			)
@@ -5151,7 +5151,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9b45a61e-e333-473e-a981-e691649fc15f")
-		(property "Reference" "#PWR0312"
+		(property "Reference" "#PWR0141"
 			(at 121.92 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -5211,7 +5211,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(reference "#PWR0312")
+					(reference "#PWR0141")
 					(unit 1)
 				)
 			)
@@ -5228,7 +5228,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9bdf6db4-3645-4185-9571-d24064226223")
-		(property "Reference" "#PWR0315"
+		(property "Reference" "#PWR0151"
 			(at 236.22 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -5288,7 +5288,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(reference "#PWR0315")
+					(reference "#PWR0151")
 					(unit 1)
 				)
 			)
@@ -5305,7 +5305,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a369ac2e-e59b-4e79-be93-85eb3e5cb463")
-		(property "Reference" "#PWR0311"
+		(property "Reference" "#PWR0140"
 			(at 121.92 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -5365,7 +5365,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(reference "#PWR0311")
+					(reference "#PWR0140")
 					(unit 1)
 				)
 			)
@@ -5382,7 +5382,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b4d8eec3-17b3-4910-b266-ba18a9f800c7")
-		(property "Reference" "#PWR0308"
+		(property "Reference" "#PWR0150"
 			(at 232.41 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -5442,7 +5442,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(reference "#PWR0308")
+					(reference "#PWR0150")
 					(unit 1)
 				)
 			)
@@ -5459,7 +5459,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7bc90c6-873d-4d18-9e97-546b7ba2d5a1")
-		(property "Reference" "#PWR0144"
+		(property "Reference" "#PWR0149"
 			(at 227.33 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -5519,7 +5519,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(reference "#PWR0144")
+					(reference "#PWR0149")
 					(unit 1)
 				)
 			)
@@ -5536,7 +5536,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b81ce90c-b3ce-4943-ac24-279c3e916a0e")
-		(property "Reference" "#PWR0314"
+		(property "Reference" "#PWR0139"
 			(at 109.22 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -5596,7 +5596,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(reference "#PWR0314")
+					(reference "#PWR0139")
 					(unit 1)
 				)
 			)
@@ -5613,7 +5613,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bb292dac-2595-4877-9c55-77b041eaf9b7")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR0146"
 			(at 209.55 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -5673,7 +5673,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(reference "#PWR052")
+					(reference "#PWR0146")
 					(unit 1)
 				)
 			)
@@ -5690,7 +5690,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bde74d53-0598-42f2-bf8f-93d447736002")
-		(property "Reference" "#PWR0313"
+		(property "Reference" "#PWR0142"
 			(at 129.54 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -5750,7 +5750,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(reference "#PWR0313")
+					(reference "#PWR0142")
 					(unit 1)
 				)
 			)
@@ -5767,7 +5767,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c341c55a-dbef-45ac-ab7a-fb50c34bbf87")
-		(property "Reference" "R207"
+		(property "Reference" "R81"
 			(at 129.54 206.756 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5829,7 +5829,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(reference "R207")
+					(reference "R81")
 					(unit 1)
 				)
 			)
@@ -5846,7 +5846,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c5f9be1d-80ea-4b81-8bf3-e72c96f43208")
-		(property "Reference" "R205"
+		(property "Reference" "R80"
 			(at 104.14 208.026 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5908,7 +5908,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(reference "R205")
+					(reference "R80")
 					(unit 1)
 				)
 			)
@@ -6003,7 +6003,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cca05044-0edb-4857-bc9d-38aa3e9762aa")
-		(property "Reference" "C68"
+		(property "Reference" "C64"
 			(at 203.2 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6065,7 +6065,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(reference "C68")
+					(reference "C64")
 					(unit 1)
 				)
 			)
@@ -6082,7 +6082,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cd2443e7-d499-422b-a7fe-34a882b222f6")
-		(property "Reference" "#PWR0145"
+		(property "Reference" "#PWR0148"
 			(at 217.17 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -6142,7 +6142,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(reference "#PWR0145")
+					(reference "#PWR0148")
 					(unit 1)
 				)
 			)
@@ -6159,7 +6159,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d010073f-461f-4f8d-b253-f6adeecb2e8b")
-		(property "Reference" "#PWR0150"
+		(property "Reference" "#PWR0143"
 			(at 173.99 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -6219,7 +6219,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(reference "#PWR0150")
+					(reference "#PWR0143")
 					(unit 1)
 				)
 			)
@@ -6236,7 +6236,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d3458668-84c2-4133-b013-806236ecdf1c")
-		(property "Reference" "R198"
+		(property "Reference" "R83"
 			(at 245.364 127 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6298,7 +6298,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(reference "R198")
+					(reference "R83")
 					(unit 1)
 				)
 			)
@@ -6315,7 +6315,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e50033fc-8f7e-4a4d-a9a1-cccf8696a2ed")
-		(property "Reference" "U5"
+		(property "Reference" "U15"
 			(at 134.366 226.568 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6402,7 +6402,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(reference "U5")
+					(reference "U15")
 					(unit 1)
 				)
 			)
@@ -6420,7 +6420,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ef4e73c3-9384-4e8b-8fb9-39bcc936d122")
-		(property "Reference" "C66"
+		(property "Reference" "C65"
 			(at 223.52 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6482,7 +6482,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(reference "C66")
+					(reference "C65")
 					(unit 1)
 				)
 			)
@@ -6570,7 +6570,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(page "16")
+					(page "26")
 				)
 			)
 		)
@@ -6657,7 +6657,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(page "17")
+					(page "27")
 				)
 			)
 		)
@@ -6744,7 +6744,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(page "14")
+					(page "24")
 				)
 			)
 		)
@@ -6831,7 +6831,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(page "19")
+					(page "29")
 				)
 			)
 		)
@@ -6918,7 +6918,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(page "15")
+					(page "25")
 				)
 			)
 		)
@@ -7005,7 +7005,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(page "18")
+					(page "28")
 				)
 			)
 		)
