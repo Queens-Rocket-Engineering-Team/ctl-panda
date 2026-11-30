@@ -2165,7 +2165,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 135.89) (xy 179.07 135.89)
+			(xy 170.18 135.89) (xy 179.07 135.89)
 		)
 		(stroke
 			(width 0)
@@ -2225,7 +2225,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 139.7) (xy 179.07 139.7)
+			(xy 170.18 139.7) (xy 179.07 139.7)
 		)
 		(stroke
 			(width 0)
@@ -2245,7 +2245,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 127) (xy 179.07 127)
+			(xy 170.18 127) (xy 179.07 127)
 		)
 		(stroke
 			(width 0)
@@ -2255,7 +2255,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 124.46) (xy 101.6 124.46)
+			(xy 109.22 124.46) (xy 101.6 124.46)
 		)
 		(stroke
 			(width 0)
@@ -2295,7 +2295,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 115.57) (xy 101.6 115.57)
+			(xy 109.22 115.57) (xy 101.6 115.57)
 		)
 		(stroke
 			(width 0)
@@ -2305,7 +2305,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 143.51) (xy 179.07 143.51)
+			(xy 170.18 143.51) (xy 179.07 143.51)
 		)
 		(stroke
 			(width 0)
@@ -2335,7 +2335,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 132.08) (xy 179.07 132.08)
+			(xy 170.18 132.08) (xy 179.07 132.08)
 		)
 		(stroke
 			(width 0)
@@ -2445,7 +2445,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 142.24) (xy 101.6 142.24)
+			(xy 109.22 142.24) (xy 101.6 142.24)
 		)
 		(stroke
 			(width 0)
@@ -2555,7 +2555,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 133.35) (xy 101.6 133.35)
+			(xy 109.22 133.35) (xy 101.6 133.35)
 		)
 		(stroke
 			(width 0)
@@ -2863,7 +2863,7 @@
 		)
 		(uuid "fcd95c69-0990-464a-ba0d-537afc12ac86")
 	)
-	(label "CS"
+	(label "CS_O"
 		(at 149.86 203.2 0)
 		(effects
 			(font
@@ -2903,6 +2903,16 @@
 		)
 		(uuid "57784294-9daa-4862-a8c1-afe44d1c10da")
 	)
+	(label "CTL4_I"
+		(at 170.18 143.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6195d1ec-32ba-4e7f-b3fa-c81036481963")
+	)
 	(label "LOAD4"
 		(at 293.37 138.43 0)
 		(effects
@@ -2913,15 +2923,15 @@
 		)
 		(uuid "7a5780f5-6fc9-494f-a68a-b7b33175b5fe")
 	)
-	(label "CTL1"
-		(at 172.72 132.08 0)
+	(label "CTL2_I"
+		(at 170.18 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "877ff65d-dc3a-417c-a0ff-e6b5e77be6fd")
+		(uuid "8dabefb7-bd9e-4625-bf8a-cbdc2b20c668")
 	)
 	(label "LOAD2"
 		(at 267.97 133.35 0)
@@ -2933,8 +2943,8 @@
 		)
 		(uuid "96e0afa3-2f5b-41ca-92e1-3253ec309c06")
 	)
-	(label "CTL1"
-		(at 106.68 115.57 180)
+	(label "CTL1_I"
+		(at 109.22 115.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2942,16 +2952,6 @@
 			(justify right bottom)
 		)
 		(uuid "98d9a482-31fa-4bfa-bda7-d7736882d9b9")
-	)
-	(label "CTL4"
-		(at 172.72 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a77b0a8d-b793-46d3-80fe-2909874a3f0b")
 	)
 	(label "LOAD2"
 		(at 208.28 135.89 180)
@@ -2963,8 +2963,8 @@
 		)
 		(uuid "b2dc1843-89c0-4866-860b-aca196e7410a")
 	)
-	(label "CTL2"
-		(at 106.68 124.46 180)
+	(label "CTL2_I"
+		(at 109.22 124.46 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2973,18 +2973,18 @@
 		)
 		(uuid "bb7800d7-4be0-4ea7-a496-b8cdf5c5aae3")
 	)
-	(label "CTL2"
-		(at 172.72 135.89 0)
+	(label "CTL3_I"
+		(at 170.18 139.7 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "ccc0fc9a-cd42-4ef8-b0f1-9dd7377e8c61")
+		(uuid "d0f910ca-702d-4a0e-b54a-e96a2c244a7c")
 	)
-	(label "CTL4"
-		(at 106.68 142.24 180)
+	(label "CTL4_I"
+		(at 109.22 142.24 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2992,6 +2992,16 @@
 			(justify right bottom)
 		)
 		(uuid "da532c7e-3547-4269-8ed5-ff999624145e")
+	)
+	(label "CTL1_I"
+		(at 170.18 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dd32b305-62a0-45fe-84c4-23750b963579")
 	)
 	(label "LOAD4"
 		(at 208.28 143.51 180)
@@ -3003,8 +3013,8 @@
 		)
 		(uuid "deea1f50-175e-49f7-a40a-d6e980ed2a84")
 	)
-	(label "CTL3"
-		(at 106.68 133.35 180)
+	(label "CTL3_I"
+		(at 109.22 133.35 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3013,18 +3023,8 @@
 		)
 		(uuid "e6fa49e2-775c-42b0-8bc5-8a670468a000")
 	)
-	(label "CTL3"
-		(at 172.72 139.7 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e8b6f481-1343-4b1e-b1ab-53c56391f464")
-	)
-	(label "CS"
-		(at 173.99 127 0)
+	(label "CS_O"
+		(at 170.18 127 0)
 		(effects
 			(font
 				(size 1.27 1.27)

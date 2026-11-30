@@ -779,7 +779,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 130.81) (xy 71.12 130.81)
+			(xy 62.23 132.08) (xy 73.66 132.08)
 		)
 		(stroke
 			(width 0)
@@ -859,7 +859,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 139.7) (xy 64.77 139.7)
+			(xy 55.88 140.97) (xy 57.15 140.97)
 		)
 		(stroke
 			(width 0)
@@ -1179,7 +1179,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 148.59) (xy 64.77 148.59)
+			(xy 55.88 149.86) (xy 57.15 149.86)
 		)
 		(stroke
 			(width 0)
@@ -1189,7 +1189,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 130.81) (xy 64.77 130.81)
+			(xy 55.88 132.08) (xy 57.15 132.08)
 		)
 		(stroke
 			(width 0)
@@ -1199,7 +1199,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 139.7) (xy 74.93 139.7)
+			(xy 62.23 140.97) (xy 69.85 140.97)
 		)
 		(stroke
 			(width 0)
@@ -1229,7 +1229,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 148.59) (xy 74.93 148.59)
+			(xy 62.23 149.86) (xy 69.85 149.86)
 		)
 		(stroke
 			(width 0)
@@ -1357,8 +1357,8 @@
 		)
 		(uuid "0e1bfed7-a1e7-4aff-be1f-5a704103d233")
 	)
-	(label "SEH"
-		(at 74.93 139.7 180)
+	(label "SEH_I"
+		(at 69.85 140.97 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1366,6 +1366,16 @@
 			(justify right bottom)
 		)
 		(uuid "0e1cd75e-8b44-4808-bb4a-136756bb947b")
+	)
+	(label "DIAG_EN_I"
+		(at 194.31 157.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0e29e03f-86e2-4bfb-9a9a-bd2c6f893c98")
 	)
 	(label "AVSAFE_CTL8"
 		(at 180.34 152.4 0)
@@ -1407,6 +1417,16 @@
 		)
 		(uuid "14b9f2ae-d967-480f-babf-f7b9dedf004e")
 	)
+	(label "DIAG_EN_I"
+		(at 284.48 157.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "151f00a1-3f1c-4515-a08f-cc3145ef260f")
+	)
 	(label "CS1"
 		(at 99.06 146.05 0)
 		(effects
@@ -1417,15 +1437,15 @@
 		)
 		(uuid "1ceae4d2-5fc8-48c7-95bc-cc76bea3dd77")
 	)
-	(label "SEL"
-		(at 284.48 213.36 0)
+	(label "SEH_I"
+		(at 284.48 209.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "1f78ff28-1766-450d-abc4-97212c2f1af1")
+		(uuid "200f3d09-e6b0-498e-b22b-e781d7e5e9bc")
 	)
 	(label "AVSAFE_CTL4"
 		(at 180.34 106.68 0)
@@ -1436,16 +1456,6 @@
 			(justify left bottom)
 		)
 		(uuid "2086c249-97c8-4a52-bc69-0b6d06bbed2b")
-	)
-	(label "SEL"
-		(at 284.48 119.38 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "21c198d2-78f5-426e-a120-b9fbe8a41a27")
 	)
 	(label "AVSAFE_CTL7"
 		(at 180.34 148.59 0)
@@ -1467,25 +1477,15 @@
 		)
 		(uuid "2bd3eb09-6572-4168-921c-9d06c32e9123")
 	)
-	(label "DIAG_EN"
-		(at 71.12 130.81 0)
+	(label "DIAG_EN_I"
+		(at 73.66 132.08 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "32d4b084-76f6-47c3-a7b8-065bafeca109")
-	)
-	(label "SEH"
-		(at 284.48 115.57 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3520e502-7d68-4930-83cf-0eaf7af18159")
 	)
 	(label "~{FAULT}5"
 		(at 120.65 130.81 0)
@@ -1497,7 +1497,7 @@
 		)
 		(uuid "3b3ea31a-f0a6-42d2-a3b9-d5f5eb82de34")
 	)
-	(label "SEH"
+	(label "SEH_I"
 		(at 194.31 115.57 0)
 		(effects
 			(font
@@ -1547,6 +1547,26 @@
 		)
 		(uuid "4ae846a4-fdfb-4bc0-a172-b5362640acbf")
 	)
+	(label "SEH_I"
+		(at 194.31 161.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4b9a4a94-ff95-4fce-8e3f-cb1a4a7e39db")
+	)
+	(label "DIAG_EN_I"
+		(at 284.48 205.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "51570ab7-7820-48a3-98df-3bd33fc8e4c7")
+	)
 	(label "~{FAULT}2"
 		(at 93.98 130.81 0)
 		(effects
@@ -1567,7 +1587,7 @@
 		)
 		(uuid "5d194a89-f12c-480e-874b-671d387e7dd6")
 	)
-	(label "SEL"
+	(label "SEL_I"
 		(at 194.31 119.38 0)
 		(effects
 			(font
@@ -1576,6 +1596,26 @@
 			(justify left bottom)
 		)
 		(uuid "5e8261e6-d5d3-4038-ae4d-bfb6ef982706")
+	)
+	(label "SEH_I"
+		(at 284.48 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "60e4fb3d-4ab3-4c4b-83b1-b1804d9f0999")
+	)
+	(label "SEH_I"
+		(at 284.48 161.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "62e064af-04c2-4c4c-8b69-5262363c5119")
 	)
 	(label "AV_CTL11"
 		(at 270.51 196.85 0)
@@ -1587,16 +1627,6 @@
 		)
 		(uuid "67c932fc-f492-45e8-8a83-667d3876e929")
 	)
-	(label "DIAG_EN"
-		(at 284.48 157.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6a8719a8-de15-433a-b726-dd132bc45b64")
-	)
 	(label "~{FAULT}4"
 		(at 111.76 130.81 0)
 		(effects
@@ -1607,7 +1637,7 @@
 		)
 		(uuid "733cea33-7ef2-4021-af13-37a6d2ddc16a")
 	)
-	(label "DIAG_EN"
+	(label "DIAG_EN_I"
 		(at 194.31 111.76 0)
 		(effects
 			(font
@@ -1616,16 +1646,6 @@
 			(justify left bottom)
 		)
 		(uuid "771074b4-7a82-4b47-b961-0bfb82a26dd6")
-	)
-	(label "SEH"
-		(at 284.48 209.55 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7a2f8ab9-23b3-4b85-a810-a07686ffd9cc")
 	)
 	(label "CS4"
 		(at 118.11 146.05 0)
@@ -1646,16 +1666,6 @@
 			(justify left bottom)
 		)
 		(uuid "7c1c7614-76cc-4fcb-aa68-03c5f9e2aa39")
-	)
-	(label "DIAG_EN"
-		(at 194.31 157.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "89cdba80-e5dd-4ec1-9d25-fb5f91189e28")
 	)
 	(label "~{FAULT}4"
 		(at 327.66 165.1 180)
@@ -1687,8 +1697,8 @@
 		)
 		(uuid "8ddc9c83-01dc-40ad-af7b-6c0feb2a9470")
 	)
-	(label "SEL"
-		(at 74.93 148.59 180)
+	(label "SEL_I"
+		(at 69.85 149.86 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1717,6 +1727,16 @@
 		)
 		(uuid "99d5de13-9be5-4b3a-9f18-b2f431874011")
 	)
+	(label "DIAG_EN_I"
+		(at 284.48 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9ae132c2-b92d-4d28-be1b-5d9b060cc303")
+	)
 	(label "~{FAULT}5"
 		(at 327.66 213.36 180)
 		(effects
@@ -1736,26 +1756,6 @@
 			(justify left bottom)
 		)
 		(uuid "a9ad9d78-cfaf-4e82-83c2-0aa5fd119b2c")
-	)
-	(label "DIAG_EN"
-		(at 284.48 205.74 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b0430604-633e-4b4d-8b21-953ee154eb86")
-	)
-	(label "SEH"
-		(at 194.31 161.29 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b091c4da-6e7a-4d08-863e-36ceb1ed7dfa")
 	)
 	(label "AVSAFE_CTL2"
 		(at 180.34 99.06 0)
@@ -1777,6 +1777,16 @@
 		)
 		(uuid "b445ea93-67c1-4ed0-932b-80844599d001")
 	)
+	(label "SEL_I"
+		(at 284.48 165.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b5921cf7-7901-445b-9f02-18b3f2f9f959")
+	)
 	(label "AV_CTL7"
 		(at 270.51 148.59 0)
 		(effects
@@ -1796,16 +1806,6 @@
 			(justify left bottom)
 		)
 		(uuid "bd081424-4949-41f7-8912-9af5a5e785ae")
-	)
-	(label "SEL"
-		(at 194.31 165.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bf1004a5-0cdb-476a-ae67-52f5a8e82868")
 	)
 	(label "~{FAULT}1"
 		(at 237.49 119.38 180)
@@ -1827,16 +1827,6 @@
 		)
 		(uuid "cffdf3bb-0291-428e-b925-d2d766508a92")
 	)
-	(label "DIAG_EN"
-		(at 284.48 111.76 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d00847a5-3f98-4b49-ba70-62e5060b9ad0")
-	)
 	(label "AVSAFE_CTL3"
 		(at 180.34 102.87 0)
 		(effects
@@ -1857,6 +1847,16 @@
 		)
 		(uuid "d5855cff-bcfc-489b-8878-530e454b22f6")
 	)
+	(label "SEL_I"
+		(at 284.48 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "db6f980a-a297-419b-afd2-f0351ca4f324")
+	)
 	(label "~{FAULT}3"
 		(at 327.66 119.38 180)
 		(effects
@@ -1866,6 +1866,26 @@
 			(justify right bottom)
 		)
 		(uuid "e0a96477-a847-4ac8-aa86-45f60ab2fcd0")
+	)
+	(label "SEL_I"
+		(at 284.48 213.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f25fe911-a110-498d-8be6-e2cbb41bbb18")
+	)
+	(label "SEL_I"
+		(at 194.31 165.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f2aa2ea3-26f5-4bc5-862e-2dc885c10ca9")
 	)
 	(label "AV_CTL6"
 		(at 270.51 144.78 0)
@@ -1886,26 +1906,6 @@
 			(justify left bottom)
 		)
 		(uuid "f9217d6d-78dd-4721-99d3-f0d4ec54ca7e")
-	)
-	(label "SEL"
-		(at 284.48 165.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f99ddd35-1a19-4e87-9036-07d82aaaf99c")
-	)
-	(label "SEH"
-		(at 284.48 161.29 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ff9db44b-4c6a-409a-9d92-95348ffb4340")
 	)
 	(global_label "+24V_SAFE"
 		(shape input)
@@ -1968,7 +1968,7 @@
 	)
 	(hierarchical_label "SEH"
 		(shape input)
-		(at 63.5 139.7 180)
+		(at 55.88 140.97 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1990,7 +1990,7 @@
 	)
 	(hierarchical_label "DIAG_EN"
 		(shape input)
-		(at 63.5 130.81 180)
+		(at 55.88 132.08 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2012,7 +2012,7 @@
 	)
 	(hierarchical_label "SEL"
 		(shape input)
-		(at 63.5 148.59 180)
+		(at 55.88 149.86 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2034,7 +2034,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 67.31 139.7 90)
+		(at 59.69 140.97 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2044,7 +2044,7 @@
 		(dnp no)
 		(uuid "07f1bf6f-d580-4903-90dc-38f32164d06f")
 		(property "Reference" "R109"
-			(at 67.31 134.874 90)
+			(at 59.69 136.144 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2054,7 +2054,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 67.31 137.414 90)
+			(at 59.69 138.684 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2064,7 +2064,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 67.31 139.7 0)
+			(at 59.69 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2075,7 +2075,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 139.7 0)
+			(at 59.69 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2086,7 +2086,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 67.31 139.7 0)
+			(at 59.69 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2113,7 +2113,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 67.31 148.59 90)
+		(at 59.69 149.86 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2123,7 +2123,7 @@
 		(dnp no)
 		(uuid "4a0d7562-e81e-48db-821f-ae2bb7cb7b67")
 		(property "Reference" "R110"
-			(at 67.31 143.764 90)
+			(at 59.69 145.034 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2133,7 +2133,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 67.31 146.304 90)
+			(at 59.69 147.574 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2143,7 +2143,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 67.31 148.59 0)
+			(at 59.69 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2154,7 +2154,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 148.59 0)
+			(at 59.69 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2165,7 +2165,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 67.31 148.59 0)
+			(at 59.69 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2346,7 +2346,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 67.31 130.81 90)
+		(at 59.69 132.08 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2356,7 +2356,7 @@
 		(dnp no)
 		(uuid "aabb009f-cfe5-4f8e-b69e-0f698621d65d")
 		(property "Reference" "R108"
-			(at 67.31 125.984 90)
+			(at 59.69 127.254 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2366,7 +2366,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 67.31 128.524 90)
+			(at 59.69 129.794 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2376,7 +2376,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 67.31 130.81 0)
+			(at 59.69 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2387,7 +2387,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 130.81 0)
+			(at 59.69 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2398,7 +2398,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 67.31 130.81 0)
+			(at 59.69 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -779,7 +779,7 @@
         "uuid": "226c5870-4123-4efa-a2b3-b42d02f59bb7"
       }
     ],
-    "used_designators": "#PWR1-409,C1-178,D1-169,F1-17,H1-4,J1-20,K1,L1-3,Q1-6,R1-253,TP1-3,U1-29,Y1-3",
+    "used_designators": "#PWR1-409,C1-196,D1-169,F1-17,H1-4,J1-20,K1,L1-3,Q1-6,R1-253,SW1-2,TP1-3,U1-32,Y1-4",
     "variants": []
   },
   "sheets": [
@@ -934,6 +934,10 @@
     [
       "6a54d598-94dd-4fe9-8fa7-0adb5f87df4e",
       "Valve Controller 5"
+    ],
+    [
+      "46680c1c-ef9f-4a2c-bbe1-7cd782183045",
+      "Clocks"
     ]
   ],
   "text_variables": {},
