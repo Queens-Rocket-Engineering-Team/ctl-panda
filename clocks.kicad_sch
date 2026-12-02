@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "${SHEETNAME}")
-		(date "2026-11-28")
+		(date "2026-11-30")
 		(rev "4.0.0")
 		(company "Queen's Rocket Engineering Team")
 		(comment 1 "Propulsion Actuation and Data Acquisition")

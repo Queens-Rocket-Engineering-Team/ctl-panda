@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "${SHEETNAME}")
-		(date "2026-11-28")
+		(date "2026-11-30")
 		(rev "4.0.0")
 		(company "Queen's Rocket Engineering Team")
 		(comment 1 "Propulsion Actuation and Data Acquisition")
@@ -2433,7 +2433,7 @@
 		)
 	)
 	(rectangle
-		(start 137.16 175.26)
+		(start 142.24 175.26)
 		(end 256.54 236.22)
 		(stroke
 			(width 0)
@@ -2446,7 +2446,7 @@
 	)
 	(text "CJC Temp"
 		(exclude_from_sim no)
-		(at 167.64 178.054 0)
+		(at 147.32 182.118 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6617,7 +6617,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(page "26")
+					(page "32")
 				)
 			)
 		)
@@ -6704,7 +6704,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(page "27")
+					(page "33")
 				)
 			)
 		)
@@ -6791,7 +6791,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(page "24")
+					(page "30")
 				)
 			)
 		)
@@ -6878,7 +6878,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(page "29")
+					(page "35")
 				)
 			)
 		)
@@ -6965,7 +6965,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(page "25")
+					(page "31")
 				)
 			)
 		)
@@ -7052,7 +7052,7 @@
 		(instances
 			(project "panda"
 				(path "/226c5870-4123-4efa-a2b3-b42d02f59bb7/c98ea09c-2573-46b6-aac8-2f63214ea4bd"
-					(page "28")
+					(page "34")
 				)
 			)
 		)

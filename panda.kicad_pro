@@ -760,7 +760,7 @@
       "version": 1
     },
     "net_format_name": "",
-    "page_layout_descr_file": "",
+    "page_layout_descr_file": "kicad-embed://qret_template.kicad_wks",
     "plot_directory": "",
     "reuse_designators": true,
     "space_save_all_events": true,
@@ -779,7 +779,7 @@
         "uuid": "226c5870-4123-4efa-a2b3-b42d02f59bb7"
       }
     ],
-    "used_designators": "#PWR1-409,C1-196,D1-169,F1-17,H1-4,J1-20,K1,L1-3,Q1-6,R1-253,SW1-2,TP1-3,U1-32,Y1-4",
+    "used_designators": "#PWR1-413,C1-212,D1-169,F1-17,H1-4,J1-20,K1,L1-3,Q1-6,R1-282,SW1-2,TP1-3,U1-32,Y1-4",
     "variants": []
   },
   "sheets": [
@@ -798,6 +798,30 @@
     [
       "bc767055-b3c6-4a6a-a966-1f8bff692aba",
       "Ethernet"
+    ],
+    [
+      "46680c1c-ef9f-4a2c-bbe1-7cd782183045",
+      "Clocks"
+    ],
+    [
+      "6fe88ea6-76e7-466a-a7fc-c26507415e28",
+      "Current Sense Frontend 1"
+    ],
+    [
+      "10205894-2d3e-4e78-a8ff-9f7235f451d8",
+      "Current Sense Frontend 2"
+    ],
+    [
+      "0008ee42-4efe-407b-88da-6c66d979792f",
+      "Current Sense Frontend 3"
+    ],
+    [
+      "4faf8078-7ad1-4165-875d-8f4f8824d352",
+      "Current Sense Frontend 4"
+    ],
+    [
+      "efa05504-1ca5-4cb8-90f9-79886ba2ad83",
+      "Current Sense Frontend 5"
     ],
     [
       "baaa8c25-ef05-4c1e-b681-81c7e32193ae",
@@ -934,10 +958,6 @@
     [
       "6a54d598-94dd-4fe9-8fa7-0adb5f87df4e",
       "Valve Controller 5"
-    ],
-    [
-      "46680c1c-ef9f-4a2c-bbe1-7cd782183045",
-      "Clocks"
     ]
   ],
   "text_variables": {},

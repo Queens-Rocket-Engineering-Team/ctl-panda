@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "${SHEETNAME}")
-		(date "2026-11-28")
+		(date "2026-11-30")
 		(rev "4.0.0")
 		(company "Queen's Rocket Engineering Team")
 		(comment 1 "Propulsion Actuation and Data Acquisition")
@@ -1173,18 +1173,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Use C0G CM caps"
-		(exclude_from_sim no)
-		(at 270.51 155.702 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "17ccdba4-d7d0-4830-acd6-9e2edab31ce0")
-	)
-	(text "~16kHz cutoff differential\nUsing 100 ohm resistance instead\nof the recommended 1k as the\nads131m0x input resistance is 330k"
+	(text "~6.5kHz cutoff differential\nUsing 100 ohm resistance instead\nof the recommended 1k as the\nads131m0x input resistance is 330k"
 		(exclude_from_sim no)
 		(at 281.686 144.018 0)
 		(effects
@@ -3525,7 +3514,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF C0G"
 			(at 254 143.5099 0)
 			(show_name no)
 			(do_not_autoplace no)

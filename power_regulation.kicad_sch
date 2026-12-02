@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "${SHEETNAME}")
-		(date "2026-11-28")
+		(date "2026-11-30")
 		(rev "4.0.0")
 		(company "Queen's Rocket Engineering Team")
 		(comment 1 "Propulsion Actuation and Data Acquisition")
@@ -4618,7 +4618,7 @@
 		)
 		(uuid "0daf0884-2496-4be2-90f4-ef137568d164")
 	)
-	(text "FB\nR_{2} = (100k)/(V_{out} - 1)=24k"
+	(text "FB\nR_{2} = (100k)/(V_{out} - 1)=9.09k"
 		(exclude_from_sim no)
 		(at 208.788 181.356 0)
 		(effects
@@ -6638,7 +6638,7 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 149.86) (xy 26.67 161.29)
+			(xy 26.67 154.94) (xy 26.67 161.29)
 		)
 		(stroke
 			(width 0)
@@ -11514,10 +11514,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "2fe5ec22-8452-41c7-92ee-0ae8d808256e")
 		(property "Reference" "R5"
-			(at 76.2 43.1799 0)
+			(at 75.438 43.434 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11528,7 +11527,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 76.2 45.7199 0)
+			(at 75.438 45.974 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21032,7 +21031,7 @@
 	)
 	(symbol
 		(lib_id "power:+24V")
-		(at 26.67 149.86 0)
+		(at 26.67 154.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21043,7 +21042,7 @@
 		(fields_autoplaced yes)
 		(uuid "f7ea80de-16b2-41aa-b6bd-4b7b958646ab")
 		(property "Reference" "#PWR07"
-			(at 26.67 153.67 0)
+			(at 26.67 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21054,7 +21053,7 @@
 			)
 		)
 		(property "Value" "+24V"
-			(at 26.67 144.78 0)
+			(at 26.67 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21064,7 +21063,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 26.67 149.86 0)
+			(at 26.67 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21075,7 +21074,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 26.67 149.86 0)
+			(at 26.67 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21086,7 +21085,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+24V\""
-			(at 26.67 149.86 0)
+			(at 26.67 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
